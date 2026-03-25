@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dev Academy</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Dev Academy</h1>
+
+        <div id="message-box"></div>
+
+        <div id="login-section">
+            <h2>Entrar</h2>
+            <form id="login-form">
+            <div class="form-group">
+                <label for="login-email">Informe o Email:</label>
+                <input type="email" id="login-email" required placeholder="exemplo@gmail.com">
+            </div>
+            <div class="form-group">
+                <label for="login-password">Informe a senha:</label>
+                <input type="password" id="login-password" required placeholder="********">
+            </div>
+            <div class="form-group">
+                <button type="submit" id="login-btn">Entrar</button>
+            </div>
+            </form>
+            <div class="nav-link-container">
+                <span>Não possui conta?</span>
+                <a href="register.html">Registrar-se</a>
+            </div>
+        </div>
+
+        <div id="dashboard-section" class="hidden">
+            <h2>Painel Protegido</h2>
+            <p>Olá, você está logado!</p>
+            <button id="fetch-data-btn" class="btn-outline">Buscar Dados</button>
+            <div id="api-data" class="api-data-box"></div>
+            <button id="logout-btn">Sair</button>
+        </div>
+
+
+    </div>
+    <script src="js/script.js" defer></script>
+</body>
+</html>

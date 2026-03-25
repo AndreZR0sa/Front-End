@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dev Academy</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Dev Academy</h1>
+
+        <div id="message-box"></div>
+
+        <form id="register-form">
+            <div class="form-group">
+                <label for="name">Informe o nome:</label>
+                <input type="text" id="name" required placeholder="Digite o nome...">
+            </div>
+            <div class="form-group">
+                <label for="email">Informe o email:</label>
+                <input type="email" id="email" required placeholder="Digite o email...">
+            </div>
+            <div class="form-group">
+                <label for="password">Informe a senha:</label>
+                <input type="password" id="password" required placeholder="************">
+            </div>
+            <div class="form-group">
+                <label for="confirm-password">Confirmar a senha:</label>
+                <input type="password" id="confirm-password" required placeholder="***********">
+            </div>
+            <div class="form-group">
+                <label for="role">Informe o tipo de Usuário:</label>
+                <select id="role" required>
+                    <option value="">Selecione um tipo</option>
+                    <option value="Admin">Administrador</option>
+                    <option value="Professor">Professor</option>
+                    <option value="User">Aluno</option>
+                </select>
+            </div>
+            <button type="submit" id="submit-btn">Registrar-se</button>
+        </form>
+
+        <div class="toggle-form">
+            <p>Já possui uma conta?</p>
+            <a href="index.html">Entrar</a>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
