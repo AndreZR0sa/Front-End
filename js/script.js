@@ -28,6 +28,12 @@ if(loginForm){
     const apiDataBox = document.getElementById('api-data');
     const logoutBtn = document.getElementById('logout-btn');
 
+    if(fetchDataBtn){
+    fetchDataBtn.addEventListener('click', () => {
+        window.location.href = 'curso.html'; // 👈 nome do seu arquivo
+    });
+}
+
     function initIndex(){
         const token = localStorage.getItem(TOKEN_KEY);
         if(token){   

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dev Academy</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Dev Academy</h1>
+
+        <div id="message-box"></div>
+
+        <div id="curso-section">
+            <h2>Criar Curso</h2>
+            <form action="" id="CursoForm">
+                <div class="form-group">
+                    <label for="titulo">Informe o titulo do curso:</label>
+                    <input type="text" name="titulo" id="titulo" placeholder="ex: Física">
+                </div>
+                <div class="form-group">
+                    <label for="descricao">Informe a descrição do curso:</label>
+                    <input type="text" name="descricao" id="descricao" placeholder="Esse curso é...">
+                </div>
+                <div class="form-group">
+                    <label for="carga-horaria">Informe a quantidade de carga horaria:</label>
+                    <input type="number" name="cargaHoraria" id="carga-horaria" placeholder="ex: 60 horas">
+                </div>
+                    <button type="submit" id="curso-btn">Criar curso</button>
+            </form>
+
+            <div class="nav-link-container">
+                <a href="index.html">Voltar para o Painel</a>
+            </div>
+        </div>
+    </div>
+    <script src="js/curso.js" defer></script>
+</body>
+</html>
